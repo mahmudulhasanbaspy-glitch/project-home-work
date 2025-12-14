@@ -1,0 +1,146 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ul,ol{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+.row{
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+
+.container{
+    max-width: 1196px;
+    margin: auto;
+}
+
+body{
+    font-family: "Epilogue", sans-serif;
+}
+p{
+    font-size: 17px;
+    color: #2D2D2D;
+    font-weight: 400;
+}
+
+.btn{
+    background-color: #2D2D2D;
+    color: white;
+    display: inline-block;
+    padding: 24px 64px;
+}
+
+
+/* -------------------------------------------------------------------------- */
+/*                             Header Starts Here                             */
+header{
+    padding: 24px 0;
+}
+header .row{
+    justify-content: space-between;
+}
+
+header ul{
+    gap: 24px;
+    color: #2D2D2D;
+}
+ 
+
+
+/* -------------------------------------------------------------------------- */
+/* -------------------------------------------------------------------------- */
+/*                              Banner Start Here                             */
+#banner{
+    padding: 42px 0;
+}
+
+#banner .row{
+    align-items: center;
+}
+
+#banner .bannerCnt{
+    width: 60%;
+}
+
+#banner .bannerImg{
+    width: 40%;
+}
+#banner h4{ 
+    font-size: 20px;
+    font-weight: 600;
+}
+#banner h1{ 
+    font-weight: 600;
+    font-size: 68px;
+    margin: 24px 0;
+}
+
+#banner p{
+    margin-bottom: 48px;
+    line-height: 27px;
+}
+.karim{
+    text-align: center;
+}
+.portfolio {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.portfolio h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 28px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.card {
+  background: #fff;
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card h3 {
+  font-size: 16px;
+  margin: 12px 0 4px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #777;
+  margin: 0 0 10px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* -------------------------------------------------------------------------- */
